@@ -101,8 +101,8 @@ const items = PIECES.map((p, i) => {
     <div class="swing">
       <div class="hook-wrap">${hookSVG()}</div>
       <div class="views">
-        <img class="side"  src="images/side-${n}.webp"  alt="" width="${sw * K}" height="${sh * K}" style="left:${(-sw * K) / 2}px">
-        <img class="front" src="images/front-${n}.webp" alt="" width="${fw * K}" height="${fh * K}" style="left:${(-fw * K) / 2}px">
+        <img class="side"  src="side-${n}.webp"  alt="" width="${sw * K}" height="${sh * K}" style="left:${(-sw * K) / 2}px">
+        <img class="front" src="front-${n}.webp" alt="" width="${fw * K}" height="${fh * K}" style="left:${(-fw * K) / 2}px">
       </div>
       <svg class="string" aria-hidden="true"><path d=""/></svg>
       <div class="tag">
